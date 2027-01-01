@@ -37,7 +37,7 @@
     
     <form action="lab2.php" method="POST">
         Email: <br>
-        <input type="email" name="email" placeholder="E-posta" required /> <br>
+        <input type="text" name="email" placeholder="E-posta" required /> <br>
         Password: <br>
         <input type="password" name="password" placeholder="Şifre" required /> <br>
     <button type="submit">Log in </button> <br>

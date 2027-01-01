@@ -34,7 +34,7 @@ $conn -> close();
 <body>
  <h2>Vulnerable Query</h2>
     <blockquote>
-        <span style="color:navy; font-weight:bold;">UPDATE </span>employee <span style="color:navy; font-weight:bold;">SET </span>useragent = <span style="color:maroon; font-weight:bold;">'" . $_SERVER['HTTP_USER_AGENT'] . "'</span> <span style="color:navy; font-weight:bold;">WHERE </span>id = <span style="color:maroon; font-weight:bold;">" . $_SERVER['userid'] . "</span>;
+        <span style="color:navy; font-weight:bold;">UPDATE </span>employee <span style="color:navy; font-weight:bold;">SET </span>user_agent = <span style="color:maroon; font-weight:bold;">'" . $_SERVER['HTTP_USER_AGENT'] . "'</span> <span style="color:navy; font-weight:bold;">WHERE </span>id = <span style="color:maroon; font-weight:bold;">" . $_SERVER['userid'] . "</span>;
     </blockquote>   
 </body>
 </html>

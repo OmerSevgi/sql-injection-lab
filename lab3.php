@@ -47,7 +47,7 @@ if (isset($_POST["email"])){
     <h1>Update your email adress</h1>
     <form action="lab3.php" method="POST">
         Email Adress: <br>
-        <input style="width:800px; height:50px;" type="email" name="email" placeholder="E-posta" required /> <br>
+        <input style="width:800px; height:50px;" type="text" name="email" placeholder="E-posta" required /> <br>
         
         <button type="submit">Update </button> <br>
     </form>

@@ -25,7 +25,7 @@ if (isset($_POST['search'])){
 <body>
     <h1>Find employee</h1>
     
-    <form action="lab1.php" method="post">
+    <form action="lab5.php" method="post">
         <input style="width: 800px; height: 50px;" type="text" name="search" />
         <input type="submit" value="search" />
     </form>
